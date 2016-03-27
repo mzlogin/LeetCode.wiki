@@ -1,8 +1,8 @@
-## 刷题方式
+**How to traverse the problems?**
 
-有两种选择：
+There are two methods.
 
-1. 先将所有题目刷一遍，然后回过头来学习别人的解法。
-2. 每做完一题就去学习别人的解法。
+1. Learn others' solutions after I traversed all problems.
+2. Learn others' solutions after I solved one problem.
 
-目前倾向第二种。
+Now I choose method two.
